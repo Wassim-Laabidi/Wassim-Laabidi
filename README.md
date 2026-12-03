@@ -11,7 +11,7 @@
 
 ## 🚀 About Me
 
-Computer Networks & Telecommunications Engineer (**INSAT Tunis**, Honors, 2026) building reliable, security-gated **AI agents**, **RAG pipelines**, and **cloud-native DevOps** systems.
+Computer Networks & Telecommunications Engineer (**INSAT**, 2026) building reliable, security-gated **AI agents**, **RAG pipelines**, and **cloud-native DevOps** systems.
 
 - 🇨🇦 **Mitacs Globalink AI Research Intern** at **York University (EASE Lab)**, supervised by Prof. M.-E. Fokaefs, designing a multi-agent CI/CD & GitOps workflow generator (`LangGraph`, `GitHub Actions`, `Argo CD`).
 - 📄 Co-author of a technical paper and a poster accepted at **CASCON 2026 (IEEE)** on automated, security-validated CI/CD generation.
@@ -75,7 +75,7 @@ Autonomous CI/CD & GitOps generation built during my Mitacs Globalink internship
 
 ## 🎓 Education
 
-- **INSAT Tunis**: National Engineering Degree in Computer Networks & Telecommunications, Honors (2023–2026)
+- **INSAT**: National Engineering Degree in Computer Networks & Telecommunications, Honors (2023–2026)
 - **ISET Zaghouan**: National Bachelor Degree in Computer Networks, Highest Honors, Top Student (2020–2023)
 
 ---
